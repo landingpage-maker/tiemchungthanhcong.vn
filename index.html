@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trung tâm Tiêm chủng Thành Công</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/swiper@9/swiper-bundle.min.css"
+    />
+    <script src="https://unpkg.com/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "brand-blue": "#1A428A",
+              "brand-orange": "#F26C2A",
+              "header-bg": "#E0F2F7",
+              "nav-bg": "#C5E4ED",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-header-bg min-h-screen">
+    <!-- Header -->
+    <div id="header"></div>
+    <!-- Banner -->
+    <div id="banner" class="mt-[86px] md:mt-0"></div>
+    <!-- Về chúng tôi -->
+    <div id="center"></div>
+    <!-- Tại sao chọn chúng tôi -->
+    <div id="why-pick-center"></div>
+    <!-- Dịch vụ -->
+    <div id="services"></div>
+    <!-- Hệ thống cơ sở -->
+    <div id="infrastructure-system"></div>
+    <div id="footer"></div>
+    <script type="module">
+      import Header from "./components/common/header.js";
+      import Footer from "./components/common/footer.js";
+      import Banner from "./components/1/banner.js";
+      import Center from "./components/1/center.js";
+      import WhyPickCenter from "./components/1/why-pick-center.js";
+      import Services from "./components/1/services.js";
+      import InfrastructureSystem from "./components/1/infrastructure-system.js";
+      Header("header");
+      Banner("banner");
+      Center("center");
+      WhyPickCenter("why-pick-center");
+      Services("services");
+      InfrastructureSystem("infrastructure-system");
+      Footer("footer");
+    </script>
+  </body>
+</html>
